@@ -73,6 +73,7 @@ Rules:
 - Completed tasks move to Done with a date; don't delete them
 - Update without asking permission
 - If only part of a task is done, split it: move the completed part to Done, leave the rest in its current section
+- **Each entry is ONE line** — a short phrase covering what it is, current status, and the blocker if any. Never inline session-by-session narrative, verification detail, or accumulated decisions into a TODO line; that belongs in JOURNAL.md (dated) or NOTES.md. If a task needs backstory, link to it ("See JOURNAL 2026-08-14") instead of repeating it. When updating an in-progress task, resist appending to its line — replace the status, don't accumulate on top of it.
 
 ---
 

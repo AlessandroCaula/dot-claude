@@ -3,10 +3,10 @@ Create a git commit and update project tracking files.
 ## Steps
 
 1. **Check staged files** with `git diff --staged --name-only`
-   - If nothing is staged, check `git status` for modified/untracked files
-   - If there are unstaged changes, ask the user: "Nothing is staged. Stage all changes and commit?"
-   - If they say yes, stage everything relevant (avoid secrets, large binaries, .env files)
-   - If they say no, stop and ask them to stage manually
+   - If something is staged, commit only that
+   - If nothing is staged, check `git status` and stage every modified and untracked file without asking (never
+     anything under `.claude/`, secrets, `.env` files or large data files); say in the reply what was staged
+   - If there is nothing to commit at all, say so and stop
 
 2. **Understand the changes** using both sources:
    - `git diff --staged` — what changed in the code
